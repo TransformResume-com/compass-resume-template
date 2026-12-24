@@ -10,6 +10,14 @@
 
 A one-page A4 resume for MBA graduates and career switchers applying to consulting, strategy, finance and general management roles. A pale blue sidebar holds an at-a-glance summary, education, skills, languages and certifications, while the wide main column carries the profile, experience and leadership. One humanist sans typeface, a deep navy accent used sparingly, no photo, and it reads well in black and white.
 
+## Who this is for
+
+A one-page A4 resume for MBA graduates and career switchers applying to consulting, strategy, finance and general management roles.
+
+## Keywords
+
+Compass resume template, Compass resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
