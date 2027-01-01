@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/compass-resume-template?ref=github)
 
-![Compass Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2889c-b59d-7510-80ec-20eda2e4d445/1797590672268.webp)
+![Compass Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2889c-b59d-7510-80ec-20eda2e4d445/1798836052182.webp)
 
 [Download the sample PDF](compass-resume-template.pdf)
 
